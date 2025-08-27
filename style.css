@@ -1,0 +1,158 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    
+}
+
+@import url('https://fonts.googleapis.com/css2?family=Raleway:ital,wght@0,100..900;1,100..900&display=swap');
+
+  body {
+    background-color: black;
+  }
+
+.container {
+    width: 100;
+    height: 500px;
+    background-color: rgb(8, 8, 8);
+    background-image: url(assests/image\ 2.png);
+    color: white;
+    margin-top: auto;
+    
+}
+    
+.logex {
+    width: 300px;
+    display: block;
+    margin-left: auto;
+    margin-right: auto;
+    margin-top: 48px;
+}
+
+
+.primer {
+    text-align: center;
+    padding-top: 16px;
+    text-transform: uppercase;
+    font-family: "RALEWAY";
+    font-weight:900;
+    font-size: 40px;
+    background-image: linear-gradient(to right, #33A8DB, #1472B7);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+  text-emphasis-color: transparent;
+  
+    
+} 
+
+.second {
+    text-align: center;
+    padding-top: 16px;
+    font-family: "RALEWAY";
+    font-size: 20px;
+}
+
+button {
+    display: block;
+    margin: 0 auto;
+    margin-top: 24px;
+    width: 200px;
+    padding: 15px;
+    text-transform: uppercase;
+    border-color: #33A8DB;
+    color:#33A8DB;
+    font-family: "RALEWAY";
+    font-weight: 900;
+    background-color: transparent;
+    cursor: pointer;
+}
+
+.learn {
+    text-align: center;
+    padding-top: 16px;
+    text-transform: uppercase;
+    font-family: "RALEWAY";
+    font-weight:800;
+    font-size: 32px;
+    color: #33A8DB;
+}
+
+.content{
+    text-align: center;
+    padding-top: 16px;
+    font-family: "RALEWAY";
+    font-size: 16px;
+    margin-bottom: 24px;
+    font-weight:100;
+    color: white;
+}
+.pill1 {
+    text-align: center;
+    background-color:#4b4b4b;
+    width: 545px;
+    display: block;
+    margin: 0 auto;
+    margin-top: 24px;
+    padding: 16px;
+    font-family: "RALEWAY";
+    color: white;
+    border-radius: 57px;
+    border-color: #1472B7;
+    box-shadow: inset 5px 5px 10px rgba(0, 0, 0, 0.5);
+    
+    
+}
+
+.destaq {
+    color: #33A8DB;
+}
+
+.banner1 {
+    width:fit-content;
+    display: block;
+    margin-left: auto;
+    margin-right: auto;
+    margin-top: 48px;
+
+}
+
+.lastText {
+    text-align: center;
+    padding-top: 16px;
+    margin-top: 24px;
+    text-transform: uppercase;
+    font-family: "RALEWAY";
+    font-weight:800;
+    font-size: 32px;
+    color: #33A8DB;
+}
+
+.men {
+    width: auto;
+    display: block;
+    margin-left: auto;
+    margin-right: auto;
+    margin-top: 48px;
+}
+
+.content2 {
+    
+    text-align: center;
+    padding-top: 16px;
+    font-family: "RALEWAY";
+    font-size: 16px;
+    margin-bottom: 24px;
+    margin-top: 24px;
+    font-weight:100;
+    color: white;
+}
+
+footer img {
+    width: auto;
+    display: block;
+    margin-left: auto;
+    margin-right: auto;
+    margin-top: 48px;
+}
+
